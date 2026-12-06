@@ -1,0 +1,7 @@
+pytest
+pytest-bdd
+pytest-playwright
+pytest-xdist
+allure-pytest-bdd
+python-dotenv
+faker
